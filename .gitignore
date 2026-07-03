@@ -1,0 +1,15 @@
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Trained models
+*.pkl
+
+# Output files
+output.csv
+
+# Duplicate dataset
+input - Copy.csv
